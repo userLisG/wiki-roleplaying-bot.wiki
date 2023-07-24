@@ -1,5 +1,8 @@
 # Introdução
-- teste
+- O BOT possui um sistema de painel do usuário, onde será adaptado todas as informações relacionadas ao próprio usuário. Não será apenas realizado por comandos, jogadores terão um painel bem mais agradável no momento de manipulação de informações. A ideia do painel do usuário é desenvolver algo mais versátil ao jogador, evitando comando em barra(`/`). Atualmente o sistema possui quatro sistemas, sendo: Criar conta, criar sugestão, criar Ticket e comandos disponíveis. Cada opção possui uma configuração de resposta diferente, focada em auxiliar os jogadores que estão inclusos no painel do usuário. O propósito do painel é estar em constante sincronia com o atual sistema dinâmico, onde seja, todas as mudanças realizadas pelo [painel administrativo](https://github.com/userLisG/wiki-roleplaying-bot/wiki/Administrator-Panel-System) serão acobertadas automaticamente no painel do usuário, dando informações aos usuários em tempo real de alteração feita pelos administradores.
+
+- Todos os usuários terão acesso aos três botões, cada um possui uma especificação diferente e nela é acobertada ao próprio gerenciamento do BOT e sistemas interativos.
+
 # Progresso
 |     User Panel System      |              Progress bar                    |                 fixed                   |
 |         :---:              |                 :---:                        |                 :---:                   |
@@ -7,3 +10,8 @@
 | Suggestions System         | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
 | Create Ticket System       | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
 | Spec Commands System       | ![tesdfd](https://geps.dev/progress/78)     | [Github Topic](https://pages.github.com/)
+
+# Create Account System
+- O sistema de criação de conta é bem versátil e pode ser manipulado pelos administradores a qualquer momento. Sua ideia é ser o mais dinâmico, com um visual agradável e que seja de fácil entendimento aos usuários leigos do Discord. A maior diferença desse sistema para os demais é que atualmente ele conta com o total de trinta questões armazenadas no seu sistema. O administrador, usando o [painel administrativo](https://github.com/userLisG/wiki-roleplaying-bot/wiki/Administrator-Panel-System) consegue configurar a quantidade de questões que os usuários deverão responder no painel. Atualmente o sistema não conta com a habilidade de gerenciamento das questões, porém em um futuro próximo desejo realizar essa alteração e após ela, os administradores de nível superior poderão alterar, adicionar e configurar novas questões automaticamente, sem necessidade de desligar o BOT ou mexer no código fonte.
+
+- O sistema de criação de contas será totalmente feito pelo Discord. Se você entrar dentro do servidor sem ter uma conta dará de cara com uma caixa de diálogo avisando que você não possui uma conta no servidor e te dará o link do servidor do Discord. Quando o jogador for ao Discord para criar sua conta, ele terá acesso ao painel do usuário com um autoexplicativo simples de como funciona o sistema. No primeiro clique o BOT já verificará se o usuário está cadastrado ou não no banco de dados, caso esteja, ele poderá ver dados dos seus personagens, caso contrário, iniciará a criação de conta do usuário.
