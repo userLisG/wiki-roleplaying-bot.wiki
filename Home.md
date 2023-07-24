@@ -3,8 +3,22 @@
 
 > - COPYRIGHT © LisGood LTDA. The progress and development.
 
-# Progress
-- O BOT está em constante progresso, sua idealização foi em 2020, mas deu-se início em 2023 no Los Santos Roleplay, porém, sua premissa sempre foi em ser estruturado para ser um BOT modular, que pudesse ser alterado sempre que houvesse necessidade. Isto é, ele é preparado para pessoas que realmente querem aprender a documentação. Veja abaixo uma lista de sistemas que há atualmente no BOT.
+# Progress bar 
+- Atualmente o BOT está em constante desenvolvimento, com seus principais conteúdos adicionais e condicionais a sua infraestrutura. Seu início, como dito na introdução, foi em 2023 no servidor Los Santos Roleplay, seu foco é se manter totalmente modular, sem haver necessidade de tais sistemas para iniciar e funcionar perfeitamente. Abaixo terá uma lista de sistemas e seu atual progresso de desenvolvimento.
+
+| Dynamic BOT System         |              Progress bar                    |                 fixed                   | 
+|         :---:              |                 :---:                        |                 :---:                   |
+| Start Dependences          | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
+| Start Functions            | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
+| Verify Connections         | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
+| Configurations BOT.json    | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
+| Verify channels            | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
+| Send embeds to channels    | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
+| Logger Dynamic System      | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
+| Insult-urls-invites System | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
+
+# Estructure
+- Veja abaixo uma lista de sistemas que há atualmente no BOT.
 ```
 modules/
   |◟ Dynamic BOT System/
