@@ -59,3 +59,6 @@ modules/
   |    ◟ Control investigations; (NO-STARTED);
   |    ◟ Control officer; (NO-STARTED);
 ```
+
+# Start Dependences
+- O projeto inicia com suas dependências principais, cada uma possui uma configuração diferente, são todas open-source que estão no site npmjs, porém, a dependência MySQL e samp-query foram alteradas por necessidade do desenvolvimento. Samp-query foi modificado e realizado algumas configurações para usarmos até mesmo em servidores que possuem segurança de nível `ddos`, anteriormente, essa livraria fazia conexão com o servidor usando o client e por isso acontecia do servidor bloquear o requerimento, já que era interpretado pela máquina como um ataque e não como um client-open. Agradeço ao @cartter, outro desenvolvedor de BOTS, por 
