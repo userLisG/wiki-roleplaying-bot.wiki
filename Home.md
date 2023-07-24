@@ -1,9 +1,9 @@
-# Credits
+# Créditos
 - O BOT possui os créditos de todos que participaram realmente do projeto, auxiiaram como um aglomerado de informações que melhoraram sua própria estrutura, resolveram seus erros e coisas inóspitas. Aos esclarecimentos, os direitos autorais do BOT são acordados a Julio Cesar, também conhecido na comunidade como KAKA ou LisG. Também possui seus direitos reservados a licenciatura padrão do próprio github que mantém os dados cobertos por mim, o gestor.
 
 > - COPYRIGHT © LisGood LTDA. The progress and development.
 
-# Progress bar 
+# Barra de progresso 
 - Atualmente o BOT está em constante desenvolvimento, com seus principais conteúdos adicionais e condicionais a sua infraestrutura. Seu início, como dito na introdução, foi em 2023 no servidor Los Santos Roleplay, seu foco é se manter totalmente modular, sem haver necessidade de tais sistemas para iniciar e funcionar perfeitamente. Abaixo terá uma lista de sistemas e seu atual progresso de desenvolvimento.
 
 | Dynamic BOT System         |              Progress bar                    |                 fixed                   | 
@@ -17,7 +17,7 @@
 | Logger Dynamic System      | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
 | Insult-urls-invites System | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
 
-# Estructure
+# Estrutura
 - Veja abaixo uma lista de sistemas que há atualmente no BOT.
 ```
 modules/
