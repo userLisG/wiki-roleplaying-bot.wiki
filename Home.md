@@ -1,9 +1,9 @@
-# ❗❗ Roleplaying BOT — Credits ❗❗
+# Credits
 - O BOT possui os créditos de todos que participaram realmente do projeto, auxiiaram como um aglomerado de informações que melhoraram sua própria estrutura, resolveram seus erros e coisas inóspitas. Aos esclarecimentos, os direitos autorais do BOT são acordados a Julio Cesar, também conhecido na comunidade como KAKA ou LisG. Também possui seus direitos reservados a licenciatura padrão do próprio github que mantém os dados cobertos por mim, o gestor.
 
 > - COPYRIGHT © LisGood LTDA. The progress and development.
 
-# ❗❗ Roleplaying BOT — Progress ❗❗
+# Progress
 - O BOT está em constante progresso, sua idealização foi em 2020, mas deu-se início em 2023 no Los Santos Roleplay, porém, sua premissa sempre foi em ser estruturado para ser um BOT modular, que pudesse ser alterado sempre que houvesse necessidade. Isto é, ele é preparado para pessoas que realmente querem aprender a documentação. Veja abaixo uma lista de sistemas que há atualmente no BOT.
 ```
 modules/
