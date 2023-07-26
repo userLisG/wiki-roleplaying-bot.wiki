@@ -11,7 +11,7 @@
 | Create Ticket System       | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
 | Spec Commands System       | ![tesdfd](https://geps.dev/progress/78)      | [Github Topic](https://pages.github.com/)
 | Interative Faction System  | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://github.com/userLisG/wiki-roleplaying-bot/wiki/User-Panel-System#interative-faction-system)
-| Interative Groups System   | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://github.com/userLisG/wiki-roleplaying-bot/wiki/User-Panel-System#interative-faction-system)
+| Interative Groups System   | ![tesdfd](https://geps.dev/progress/89)     | [Github Topic](https://github.com/userLisG/wiki-roleplaying-bot/wiki/User-Panel-System#interative-groups-system)
 
 # Commands interative Sytem
 O sistema de comandos também é totalmente imersivo a modificações pelos desenvolvedores. O propósito do sistema de comandos é deixar o mais prático e adaptado possível para o usuário, isto é, ele pode ser configurado, criado ou modificado simplesmente acessando o arquivo `./spec_commands.js`, lá o desenvolvedor conseguirá realizar todas as ações disponíveis no botão de comandos disponíveis. 
