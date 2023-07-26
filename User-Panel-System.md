@@ -11,12 +11,12 @@
 | Create Ticket System       | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
 | Spec Commands System       | ![tesdfd](https://geps.dev/progress/78)     | [Github Topic](https://pages.github.com/)
 
-# Create Account System
+## Create Account System
 - O sistema de criação de conta é bem versátil e pode ser manipulado pelos administradores a qualquer momento. Sua ideia é ser o mais dinâmico, com um visual agradável e que seja de fácil entendimento aos usuários leigos do Discord. A maior diferença desse sistema para os demais é que atualmente ele conta com o total de trinta questões armazenadas no seu sistema. O administrador, usando o [painel administrativo](https://github.com/userLisG/wiki-roleplaying-bot/wiki/Administrator-Panel-System) consegue configurar a quantidade de questões que os usuários deverão responder no painel. Atualmente o sistema não conta com a habilidade de gerenciamento das questões, porém em um futuro próximo desejo realizar essa alteração e após ela, os administradores de nível superior poderão alterar, adicionar e configurar novas questões automaticamente, sem necessidade de desligar o BOT ou mexer no código fonte.
 
 - O sistema de criação de contas será totalmente feito pelo Discord. Se você entrar dentro do servidor sem ter uma conta dará de cara com uma caixa de diálogo avisando que você não possui uma conta no servidor e te dará o link do servidor do Discord. Quando o jogador for ao Discord para criar sua conta, ele terá acesso ao painel do usuário com um autoexplicativo simples de como funciona o sistema. No primeiro clique o BOT já verificará se o usuário está cadastrado ou não no banco de dados, caso esteja, ele poderá ver dados dos seus personagens, caso contrário, iniciará a criação de conta do usuário.
 
-[06:03, 25/07/2023] Julio Cesar: ## Create Suggestion System
+## Create Suggestion System
 O sistema de criações de sugestões funciona da maneira mais simples possível, basta clicar no botão e responder um modal com sua própria sugestão. Também usamos um recurso de armazenamento, isto é, usamos o lowdb para saber quantas sugestões foram enviadas e sempre atualiza, conforme uma sugestão é enviada, ele salva a sua quantidade.
 
 Essa sugestão será processada no chat estabelecido pelos gestores do servidor no início do BOT, então após o usuário responder ao modal, será criado uma mensagem em embed no canal com o título da sugestão de número armazenado, dois emojis de positivo e negativo e uma thread pública para que os usuários consigam comentar ou falar algo relacionado a aquela sugestão.
