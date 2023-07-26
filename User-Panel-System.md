@@ -47,7 +47,7 @@ O sistema de facções conta atualmente como um dos mais práticos e fáceis sis
 O administrador poderá:
 1. Alterar o nome da facção;
 2. Alterar o tipo da facção (Possui três tipos: Criminosa | Pública | Governamental);
-3.Alterar descrição da facção.
+3. Alterar descrição da facção.
 4. Alterar nível de oficial da facção.
 5. Alterar recrutamento da facção.
 6. Excluir facção.
