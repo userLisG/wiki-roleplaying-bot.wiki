@@ -56,7 +56,7 @@ O administrador poderá:
 Alterações do nome da facção está configurada para no máximo, 30 caracteres, disponíveis para emojis e caracteres especiais.
 Alterações de tipos se estabilizam em três grupos, Criminosas, Públicas e Governamentais. Cada grupo possui uma especificação diferente, facções do tipo Governamental possuem liberação do botão de ativação e desativação do recrutamento enquanto facções criminosas e públicas não possuem acesso a esse respectivo botão. Também incluso que facções governamentais, quando estão com o recrutamento desativado, o convite do grupo ficará desativado no [painel do usuário](urlaquiii), apenas quando ativado que disponibilizará o grupo de convite. As configurações dão dadas ao arquivo `./logs/factions.jsom` é lá estará todos os dados adaptados das facções.
 
-# Interative Groups System
+## Interative Groups System
 O sistema de grupos também é totalmente interativo e manipulável pelo nosso gerenciamento de BOT. Como o servidor abrange uma margem grande de grupos de monitoramento, o BOT poderá realizar essa verificação automática, principalmente em ações que o administrador precisaria estar no grupo para realizá-las, ele simplesmente pode modificar o grupo usando o BOT. 
 
 O sistema de gerenciamento de grupos é permitido apenas para administradores, ou seja, usuários comuns não terão acesso a adição do BOT em seus respectivos grupos sem o gerenciamento do BOT.
