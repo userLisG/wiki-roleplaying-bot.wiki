@@ -1,6 +1,1 @@
-1. [update new configurations to system factions ilegais](https://github.com/userLisG/roleplaying-bot/commit/557bfee3165bc191a9f1958ccc2fca4e75e65dcc)
-1. [update new configurations to official and unofficial faction](https://github.com/userLisG/roleplaying-bot/commit/a81094e2244bf0fb593652aab5339d2c48c70a61)
-1. [configurations 12 files, optimize faction system](https://github.com/userLisG/roleplaying-bot/commit/5c5abcf2e1f49a9d471173cc44f46f7dc9947ba2)
-1. [update optimize faction system](https://github.com/userLisG/roleplaying-bot/commit/c7df2b9c72e25901c2837a540fa8dfd255a8bf94)
-1. [configurations to factions](https://github.com/userLisG/roleplaying-bot/commit/3e2e5abc57d15849fee030e0afc33a3bc1d9c785)
-1. [update new index and create get informations logs user](https://github.com/userLisG/roleplaying-bot/commit/7ac6e1dd0c18bc3d2ac49befc303ad8ab7996d19)
+> COPYRIGHT © LisGood LTDA. The progress and development
