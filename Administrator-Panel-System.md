@@ -10,3 +10,5 @@
 ### Manager Factions System
 ### Manager Users System
 ### Manager BOT System
+#### Manager Options Systems
+#### Manager Logs
