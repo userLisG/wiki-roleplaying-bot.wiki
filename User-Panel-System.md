@@ -11,6 +11,11 @@
 | Create Ticket System       | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
 | Spec Commands System       | ![tesdfd](https://geps.dev/progress/78)     | [Github Topic](https://pages.github.com/)
 
+# Commands interative Sytem
+O sistema de comandos também é totalmente imersivo a modificações pelos desenvolvedores. O propósito do sistema de comandos é deixar o mais prático e adaptado possível para o usuário, isto é, ele pode ser configurado, criado ou modificado simplesmente acessando o arquivo `./spec_commands.js`, lá o desenvolvedor conseguirá realizar todas as ações disponíveis no botão de comandos disponíveis. 
+
+Atualmente o BOT possui um total de 8 comandos e está implementado com 2 sistemas diferentes de interação, sendo o sistema de facções e o sistema de monitoramento de grupos. Os administradores realizam o gerenciamento desses dois sistemas, sem sequer contar com o acesso a algum banco de dados, com exceção do seu próprio arquivo de armazenamento.
+
 ## Create Account System
 - O sistema de criação de conta é bem versátil e pode ser manipulado pelos administradores a qualquer momento. Sua ideia é ser o mais dinâmico, com um visual agradável e que seja de fácil entendimento aos usuários leigos do Discord. A maior diferença desse sistema para os demais é que atualmente ele conta com o total de trinta questões armazenadas no seu sistema. O administrador, usando o [painel administrativo](https://github.com/userLisG/wiki-roleplaying-bot/wiki/Administrator-Panel-System) consegue configurar a quantidade de questões que os usuários deverão responder no painel. Atualmente o sistema não conta com a habilidade de gerenciamento das questões, porém em um futuro próximo desejo realizar essa alteração e após ela, os administradores de nível superior poderão alterar, adicionar e configurar novas questões automaticamente, sem necessidade de desligar o BOT ou mexer no código fonte.
 
@@ -23,7 +28,7 @@ Essa sugestão será processada no chat estabelecido pelos gestores do servidor 
 
 O atual sistema de salvamento conta com interações ao lowdb, armazena a sugestão enviada no log `./logs/temporary.json` e salvará a configuração na variável `enviado`, ou seja, sempre que essa variável for puxada pelo sistema de sugestões ela atualizará com +1 no meu sistema, isso é bem simples e usamos .assign para corresponder a adição pelo lowdb.
 
-# Ticket System
+## Ticket System
 O sistema de ticket é totalmente personalizável, suas questões podem ser corrigidas, adicionadas ou deletadas simplesmente indo no `./menu_Ticket.js`, ele armazena todos os menus de configurações adaptáveis ao sistema de ticket e pode ser alterado conforme a preferência dos gestores.
 
 Deixo incluso também que não há necessidade de alterar dados fúteis manualmente, como o IP, porta, cache, fóruns, site e dentre várias outras informações, isto é, elas são atualizadas automaticamente, conforme os gestores ou responsáveis pelo BOT atualizarem esse tipo de dado pelo painel administrativo. A preferência do sistema de ticket é ser totalmente interativo com o usuário, mas que não atrapalhe o administrador ou deixe algo visualmente desagradável, ou seja, até ser de fato solicitado a presença de um administrador, os canais atribuídos a categoria de ticket ficarão escondidos e não poderão ser acessados por terceiros, apenas pelo criador do ticket e usuários com o cargo de administrador global, com acesso geral, de resto, ninguém mais terá acesso.
@@ -33,11 +38,6 @@ O usuário ao abrir um ticket conseguirá ver uma embed com um `selectMenu` disp
 O sistema de ticket só possui três botões e o resto é menus, tudo para deixar o mais agradável possível. O jogador poderá excluir o canal a qualquer momento finalizando o ticket pelo botão 'finalizar ticket', ou caso haja necessidade, o administrador também terá acesso ao botão 'Forçar finalização' para encerrar bruscamente o encerramento do ticket.
 
 O BOT também possui um sistema de transcript, mas não usamos dependências externas, como hastebin ou pastebin, ele armazena todas as informações usando messageColletor e salva tudo em um arquivo em .txt que, ao ser finalizado o ticket ou forçado seu encerramento será publicado automaticamente como arquivo em um canal privado, selecionado inicialmente pelo arquivo de configurações.
-
-# Commands interative Sytem
-O sistema de comandos também é totalmente imersivo a modificações pelos desenvolvedores. O propósito do sistema de comandos é deixar o mais prático e adaptado possível para o usuário, isto é, ele pode ser configurado, criado ou modificado simplesmente acessando o arquivo `./spec_commands.js`, lá o desenvolvedor conseguirá realizar todas as ações disponíveis no botão de comandos disponíveis. 
-
-Atualmente o BOT possui um total de 8 comandos e está implementado com 2 sistemas diferentes de interação, sendo o sistema de facções e o sistema de monitoramento de grupos. Os administradores realizam o gerenciamento desses dois sistemas, sem sequer contar com o acesso a algum banco de dados, com exceção do seu próprio arquivo de armazenamento.
 
 ## Interative Faction System 
 O sistema de facções conta atualmente como um dos mais práticos e fáceis sistemas, principalmente ao desenvolvimento do usuário. Com esse sistema totalmente adaptado o universo de gerenciamento de facções se tornou algo fácil e prático, totalmente versátil aos membros da equipe de facções e seus principais usuários, os líderes de facções. Pelo [painel do usuário](urllsaqui) sistema de verificação de facções será totalmente imersivo. 
