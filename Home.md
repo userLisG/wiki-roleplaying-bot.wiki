@@ -8,9 +8,9 @@
 
 | Dynamic BOT System         |              Progress bar                    |                 fixed                   | 
 |         :---:              |                 :---:                        |                 :---:                   |
-| Start Dependences          | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://github.com/userLisG/wiki-roleplaying-bot/wiki/Home/_edit#start-dependences)
-| Start Functions            | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://github.com/userLisG/wiki-roleplaying-bot/wiki/Home/_edit#start-functions)
-| Verify Connections         | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
+| Start Dependences          | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://github.com/userLisG/wiki-roleplaying-bot/wiki#start-dependences)
+| Start Functions            | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://github.com/userLisG/wiki-roleplaying-bot/wiki#start-functions)
+| Verify Connections         | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://github.com/userLisG/wiki-roleplaying-bot/wiki#verify-connections)
 | Configurations BOT.json    | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
 | Verify channels            | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
 | Send embeds to channels    | ![tesdfd](https://geps.dev/progress/100)     | [Github Topic](https://pages.github.com/)
