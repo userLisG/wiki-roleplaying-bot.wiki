@@ -42,7 +42,7 @@ modules/
   |  ◟ Verify channels to configurations (COMPLETE);
   |  ◟ Verify embeds to messages in channels selected (COMPLETE);
   |  ◟ Verify and monitor System (COMPLETE);
-  |  ◟ Logger Dynamic System; (INCOMPLETE);
+  |  ◟ Logger Dynamic System; (COMPLETE);
   |  ◟ Insults and urls spam System (COMPLETE);
   |
   |◟User Panel System/
