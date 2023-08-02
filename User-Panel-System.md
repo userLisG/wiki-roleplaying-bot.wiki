@@ -23,6 +23,28 @@ Atualmente o BOT possui um total de 10 comandos e está implementado com 2 siste
 
 - O sistema de criação de contas será totalmente feito pelo Discord. Se você entrar dentro do servidor sem ter uma conta dará de cara com uma caixa de diálogo avisando que você não possui uma conta no servidor e te dará o link do servidor do Discord. Quando o jogador for ao Discord para criar sua conta, ele terá acesso ao painel do usuário com um autoexplicativo simples de como funciona o sistema. No primeiro clique o BOT já verificará se o usuário está cadastrado ou não no banco de dados, caso esteja, ele poderá ver dados dos seus personagens, caso contrário, iniciará a criação de conta do usuário.
 
+# Create Account System
+- O sistema de criação de contas é totalmente imersivo a estrutura do universo roleplaying, o propósito dele é ser o mais didático e imersivo, mas sem seguir a mesma lógica que os outros BOTS de Whitelist. Esse BOT seguirá seu próprio parâmetro de whitelist que nenhum outro BOT possui. Nossa lógica será gerar uma série de questões que serão embaralhadas a cada usuário que tentar criar sua conta, para isso vamos usar o lowdb e manter o salvamento os dados em arquivos .json para que, caso o BOT tenha uma queda ou algo relacionado, não percamos todo uma resposta realizada pelo usuário e cause problemas que façam ele ter que fazer novamente.
+
+- Usaremos MySQL para conectar com o banco de dados do servidor, isto é, o banco de dados que foi cadastrado pelo [painel administrativo de nível superior](https://github.com/), nós fazemos várias interações para verificar se de fato o usuário daquela pessoa está sendo verificada ou se realmente existe. 
+
+ - 1. Conectamos a primeira vez em uma resposta de modal para verificar se o usuário existe ou não no banco de dados. Lá, verificamos usando um contador (nativo do MySQL) para ver se for 0, é que não existe, se tiver resposta é que existe aquela conta.
+- 2. Conectamos para verificar novamente se existe uma password com a mesma criptografia no banco de dados, se existir, ele gera outra criptografia com outra senha aleatória.
+- 3. Conectamos a última vez para realizar a inserção desse usuário no banco de dados.
+
+- Nós também possuímos algumas definições para checar se esse usuário foi duplicado, principalmente para espertinhos que querem burlar ou bugar nossas dependências. Se dois usuários iniciarem a criação de conta, ele verificará e responderá se está havendo algo relacionado a burlagem do sistema e reportará um aviso aos administradores e dará um mute automático de uma hora para aquele que fez essa ação, proposital ou não. Nós realizamos essa punição como forma de demonstrar que ele fez o erro.
+
+- Os jogadores que criarem suas respectivas contas, receberão uma mensagem no privado com dados do servidor, lá terá uma senha aleatória gerada pelo próprio BOT, porém, o usuário poderá realizar a alteração no momento que logar no jogo, usando o comando `/alterarsenha`, mas no momento que o usuário alterar a senha, não nos responsabilizamos por qualquer problema relacionado a perca de senha, apenas se for enviado uma solicitação por esquecer ou perder a senha.
+
+### Questions to Account System:
+- O sistema de questões do servidor segue um parâmetro diferente de outros BOTS que usam de whitelist. Nosso sistema possui uma série de questões estabelecidas, atualmente nosso sistema conta com o total de 30 questões e poderá ser adicionado a qualquer momento, sem haver necessidade de nenhum uso dos comandos ou etcétera. Essas questões são aleatórias no momento que são puxadas no sistema de criação de contas, ou seja, quando o jogador puxar para criar uma conta, ele embaralha um total de 8 questões por `Select Menu`, ou seja, cada um terá uma série de questões diferentes, para evitar que se aproveitem disso. Depois de responder o total dessas 8 questões, você também terá que responder três em forma de modals (Painéis que aparecem na sua tela).
+
+> **NOTA DO DEV:**
+> 1. Essas trinta questões foram criadas por mim, Telhada, Ek*(carol SAMP)* e Melissa*(Abby)*.
+> 2. Não há como alterar a quantidade das questões, apenas no código-fonte. (Em um futuro próximo, dará.)
+> 3. Tudo será armazenado no arquivo `./modules/logs/temporary.json`, na categoria: `LOGS_ACCOUNTS`. 
+> 4. As contas também são armazenadas no arquivo temporário.
+
 ## Create Suggestion System
 O sistema de criações de sugestões funciona da maneira mais simples possível, basta clicar no botão e responder um modal com sua própria sugestão. Também usamos um recurso de armazenamento, isto é, usamos o lowdb para saber quantas sugestões foram enviadas e sempre atualiza, conforme uma sugestão é enviada, ele salva a sua quantidade.
 
