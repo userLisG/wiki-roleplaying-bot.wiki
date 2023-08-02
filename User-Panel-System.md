@@ -35,7 +35,7 @@ Atualmente o BOT possui um total de 10 comandos e está implementado com 2 siste
 
 - Os jogadores que criarem suas respectivas contas, receberão uma mensagem no privado com dados do servidor, lá terá uma senha aleatória gerada pelo próprio BOT, porém, o usuário poderá realizar a alteração no momento que logar no jogo, usando o comando `/alterarsenha`, mas no momento que o usuário alterar a senha, não nos responsabilizamos por qualquer problema relacionado a perca de senha, apenas se for enviado uma solicitação por esquecer ou perder a senha.
 
-### Questions to Account System:
+### Questions to Account System
 - O sistema de questões do servidor segue um parâmetro diferente de outros BOTS que usam de whitelist. Nosso sistema possui uma série de questões estabelecidas, atualmente nosso sistema conta com o total de 30 questões e poderá ser adicionado a qualquer momento, sem haver necessidade de nenhum uso dos comandos ou etcétera. Essas questões são aleatórias no momento que são puxadas no sistema de criação de contas, ou seja, quando o jogador puxar para criar uma conta, ele embaralha um total de 8 questões por `Select Menu`, ou seja, cada um terá uma série de questões diferentes, para evitar que se aproveitem disso. Depois de responder o total dessas 8 questões, você também terá que responder três em forma de modals (Painéis que aparecem na sua tela).
 
 > **NOTA DO DEV:**
