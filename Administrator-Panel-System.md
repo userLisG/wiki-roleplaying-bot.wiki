@@ -1,6 +1,9 @@
 # Introdução
 
 ## Níveis dos painéis
+### Painel de nível inferior
+### Painel de nível intermediário
+### Painel de nível superior
 
 ## Estrutura de gerenciamentos
 
