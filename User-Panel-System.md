@@ -38,6 +38,12 @@ Atualmente o BOT possui um total de 10 comandos e está implementado com 2 siste
 ### Questions to Account System
 - O sistema de questões do servidor segue um parâmetro diferente de outros BOTS que usam de whitelist. Nosso sistema possui uma série de questões estabelecidas, atualmente nosso sistema conta com o total de 30 questões e poderá ser adicionado a qualquer momento, sem haver necessidade de nenhum uso dos comandos ou etcétera. Essas questões são aleatórias no momento que são puxadas no sistema de criação de contas, ou seja, quando o jogador puxar para criar uma conta, ele embaralha um total de 8 questões por `Select Menu`, ou seja, cada um terá uma série de questões diferentes, para evitar que se aproveitem disso. Depois de responder o total dessas 8 questões, você também terá que responder três em forma de modals (Painéis que aparecem na sua tela).
 
+### Manager characters to Account System
+- O sistema de gerenciamento de personagens é totalmente adaptável, lá você poderá realizar as configurações avançadas em relação a estruturar informações sobre sua personalidade, roupas, trajes que usa, acessórios personalizados, cor dos olhos, cor de cabelo e dentre várias outras coisas que estarão listadas abaixo. Inicialmente, você terá que clicar no botão de gerir conta, caso não possua nenhuma conta vinculada ao seu Discord e nenhum personagem, apenas abrirá o painel de criação de contas, mas se existir uma conta e nenhum personagem, será adicionado ao painel de criação de personagens, onde você escolherá todas as informações dele.
+
+#### Security Code to Character System
+- Para segurança no momento que você criar seu personagem, você precisará definir um código de segurança, nele, caso alguém consiga acessar seu usuário do Discord, não conseguirá realizar nenhuma ação contra seu personagem.
+
 > **NOTA DO DEV:**
 > 1. Essas trinta questões foram criadas por mim, Telhada, Ek*(carol SAMP)* e Melissa*(Abby)*.
 > 2. Não há como alterar a quantidade das questões, apenas no código-fonte. (Em um futuro próximo, dará.)
